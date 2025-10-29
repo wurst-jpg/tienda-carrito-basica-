@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">MiTienda</a>
+            <nav class="navbar">
+                <a href="index.html">Inicio</a>
+                <a href="cart.html" class="cart-link">
+                    Carrito <span class="cart-count">0</span>
+                </a>
+            </nav>
+            <div class="theme-switcher">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="main-title">Tu Carrito de Compras</h1>
+        <div id="cart-container" class="cart-layout">
+            <div id="cart-items" class="cart-items-list">
+                <!-- Los artículos del carrito se cargarán aquí -->
+            </div>
+            <div id="cart-summary" class="cart-summary">
+                <!-- El resumen del carrito se cargará aquí -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MiTienda. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
